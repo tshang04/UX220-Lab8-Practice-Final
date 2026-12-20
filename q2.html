@@ -1,1 +1,46 @@
-<!-- rewrite this document with the required content -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tim Berners-Lee and the World Wide Web</title>
+</head>
+
+<body>
+    <main>
+        <h1>Tim Berners-Lee and the Invention of the World Wide Web</h1>
+
+                <a href="https://wikipedia.org/wiki/Tim_Berners-Lee" target="_blank" rel="noopener noreferrer">
+            <img src="tim.jpg" alt="Portrait of Sir Tim Berners-Lee, inventor of the World Wide Web - Read his Wikipedia article (opens in a new tab)" width="250"> 
+        </a>
+
+        <h2>Sir Tim Berners-Lee invented the World Wide Web in 1989 around three foundational technologies:</h2> 
+
+        <dl>
+            <dt>HTML (HyperText Markup Language)</dt>
+            <dd>The standard markup language used to structure and format web pages and their content.</dd>
+
+            <dt>URL / URI (Uniform Resource Locator / Identifier)</dt>
+            <dd>A unique address used to locate and identify every individual resource on the web.</dd>
+
+            <dt>HTTP (Hypertext Transfer Protocol)</dt>
+            <dd>The communication protocol that allows web browsers and servers to request and exchange linked resources across the internet.</dd>
+        </dl>
+    </main>
+
+    <footer>
+        <p>&copy; <x-year></x-year> Web History Assignment. All rights reserved.</p>
+    </footer>
+
+    <script>
+        class CurrentYear extends HTMLElement {
+            connectedCallback() {
+                this.innerHTML = new Date().getFullYear();
+            }
+        }
+        customElements.define("x-year", CurrentYear);
+    </script>
+</body>
+
+</html>
